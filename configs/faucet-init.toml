@@ -1,0 +1,11 @@
+# Faucet Configuration File
+# Usage: miden-client new-account faucet -i faucet-init.toml
+
+# Token symbol (max 4 characters)
+token_symbol = "DEMO"
+
+# Decimal places (8 = 1 DEMO = 100,000,000 base units)
+decimals = 8
+
+# Maximum supply
+max_supply = 1000000000000000
